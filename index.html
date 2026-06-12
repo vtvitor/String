@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <title>String</title>
+</head>
+<body>
+    <label>Digite uma frase ou palavra:</label>
+<input type="text" id="textoPrincipal" placeholder="Texto principal">
+<br><br>
+
+<h2>Campos </h2>
+<input type="text" id="palavraAntiga" placeholder="Palavra a substituir">
+<input type="text" id="palavraNova" placeholder="Nova palavra">
+<input type="text" id="palavraBusca" placeholder="Palavra para buscar a posição">
+<br><br>
+
+<button onclick="primeiraUltimaLetra()">Primeira/Ultima Letra</button>
+<button onclick="contarCaracteres()">Contar Caracteres</button>
+<button onclick="converterMaiusculas()">Maiusculas</button>
+<button onclick="converterMinusculas()">Minusculas</button>
+<button onclick="verificarJava()">Contem "Java"</button>
+<button onclick="substituirPalavra()">Substituir Palavra</button>
+<button onclick="separarNomes()">Separar (Split)</button>
+<button onclick="removerEspacos()">Remover Espaços (Trim)</button>
+<button onclick="cincoPrimeiros()">5 Primeiros Caracteres</button>
+<button onclick="posicaoPalavra()">Posição (IndexOf)</button>
+
+<br><br>
+<h3 id="resultado">Resultado: </h3>
+
+</body>
+</html>
